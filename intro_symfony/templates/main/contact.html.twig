@@ -1,0 +1,55 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Contact - Louis{% endblock %}
+
+{% block stylesheets %}
+{# Import des icônes FontAwesome #}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+{% endblock %}
+
+{% block body %}
+<div class="container mt-5 pt-5">
+    {# Ta carte de contact #}
+    <div class="contact-card-custom overflow-hidden">
+        <div class="p-4 text-center text-white" style="background: #302b63;">
+            <h4 class="mb-0">Me contacter</h4>
+        </div>
+
+        <div class="p-4">
+            <form action="#" method="post">
+                <div class="mb-3">
+                    <input type="text" class="form-control-compact w-100" placeholder="Votre nom" required>
+                </div>
+                <div class="mb-3">
+                    <input type="email" class="form-control-compact w-100" placeholder="Votre email" required>
+                </div>
+                <div class="mb-3">
+                    <textarea class="form-control-compact w-100" rows="4" placeholder="Votre message..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit-custom w-100">Envoyer</button>
+            </form>
+        </div>
+    </div>
+
+    {# --- DIV DES RÉSEAUX SOCIAUX --- #}
+    <div class="social-section">
+        <a href="https://github.com/ton-pseudo" target="_blank" class="social-link" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/ton-nom" target="_blank" class="social-link" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://x.com/ton-pseudo" target="_blank" class="social-link" title="x">
+            <i class="bi bi-x"></i>
+        </a>
+        <a href="mailto:ton-email@exemple.com" class="social-link" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+    </div>
+
+    <div class="text-center mt-5">
+        <a href="{{ path('app_home') }}" class="text-muted small text-decoration-none">← Retour à l'accueil</a>
+    </div>
+</div>
+{% endblock %}

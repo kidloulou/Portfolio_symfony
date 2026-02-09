@@ -1,0 +1,26 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - Louis{% endblock %}
+
+{% block stylesheets %}
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+
+{% endblock %}
+
+{% block body %}
+    <section class="hero-section">
+        <div>
+            <div class="typewriter-container mb-4">
+                <div class="typewriter">
+                    <h1>Salut, moi c'est Louis !</h1>
+                </div>
+            </div>
+            
+            <div class="fade-in-delayed">
+                 <p class="lead mb-4" style="font-size: 1.5rem; color: #ccc;">Développeur Web Symfony & Fullstack</p>
+                 <a href="{{ path('app_projects') }}" class="btn btn-outline-warning btn-lg px-4 me-sm-3 fw-bold">Voir mes projets</a>
+                 <a href="{{ path('app_cv') }}" class="btn btn-outline-light btn-lg px-4">Mon CV</a>
+            </div>
+        </div>
+    </section>
+{% endblock %}

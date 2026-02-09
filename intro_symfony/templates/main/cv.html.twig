@@ -1,0 +1,35 @@
+
+{% extends 'base.html.twig' %}
+
+
+{% block title %}Mon CV PDF - Louis Davin{% endblock %}
+
+{% block stylesheets %}
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
+{% endblock %}
+
+{% block body %}
+
+
+<div class="container mt-5 pt-5 pb-5 text-center">
+    <h1 class="mb-4" style="color: #302b63; font-weight: 800;">Mon Curriculum Vitae</h1>
+    
+    <div class="cv-pdf-container">
+        {# Le chemin 'uploads/cv-louis.pdf' part de ton dossier public/ #}
+        <iframe src="{{ asset('uploads/cv.pdf') }}" class="cv-iframe">
+            <p>Votre navigateur ne supporte pas l'affichage des PDF. 
+               <a href="{{ asset('uploads/cv.pdf') }}">Télécharger le CV ici.</a>
+            </p>
+        </iframe>
+    </div>
+
+    <div class="mt-4">
+        <a href="{{ asset('uploads/cv') }}" class="btn btn-outline-dark me-2" download>
+            <i class="fas fa-download me-2"></i>Télécharger en PDF
+        </a>
+        <a href="{{ path('app_home') }}" class="btn btn-link text-muted text-decoration-none">
+            ← Retour à l'accueil
+        </a>
+    </div>
+</div>
+{% endblock %}
